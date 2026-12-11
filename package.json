@@ -4,12 +4,13 @@
   "version": "0.1.0",
   "type": "module",
   "engines": {
-    "node": ">=18"
+    "npm": ">=11.21.3",
+    "node": ">=26.15.0"
   },
   "scripts": {
-    "dev": "node init && vite",
+    "dev": "vite",
     "type-check": "tsc -b",
-    "build": "node init && tsc -b && node build.mjs",
+    "build": "tsc -b && node build.mjs",
     "vercel-build": "tsc -b && node build.mjs",
     "preview": "vite preview"
   },
